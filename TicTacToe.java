@@ -1,4 +1,6 @@
-// Tutorial from The Sever Side
+/* Tutorial from The Sever Side
+Modifications verifying users input and redirecting them to correct inputs */
+
 public class TicTacToe{
 	public static void main(String[] args){
 		char[] board = {'1','2','3','4','5','6','7','8','9'}; // Blank board
@@ -14,26 +16,8 @@ public class TicTacToe{
 			new java.util.Scanner(System.in);
 			var input = 0;
 			
-			/*
-			while(true){
-				try{
-					var scanner = new java.util.Scanner(System.in);
-					input = scanner.nextInt();
-					break;
-				} catch (Exception e) {
-					System.out.print("Invalid input. Please enter an integer");
-				}
-
-
-			}
-			*/
 			input = correctValue(input, board);
-			//var scanner = new java.util.Scanner(System.in);
-			//var input = scanner.nextInt();
 			board[input-1] = whoseTurnItIs;
-
-
-
 
 			// Possible solutions
 			if ( (board[0] + board[1] + board[2] == (whoseTurnItIs*3)) // first row
